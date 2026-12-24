@@ -4,7 +4,7 @@
 [![Scikit-Learn](https://img.shields.io/badge/Scikit--Learn-Pipeline-F7931E?logo=scikitlearn&logoColor=white)](https://scikit-learn.org/)
 [![XGBoost](https://img.shields.io/badge/XGBoost-Gradient%20Boosting-EB4034)](https://xgboost.readthedocs.io/)
 [![SHAP](https://img.shields.io/badge/XAI-SHAP-8E44AD)](https://shap.readthedocs.io/)
-[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/AlyssonFogace/4-a-DIO/blob/main/deteccao_anomalias_transacoes.ipynb)
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/AlyssonFogace/deteccao-anomalias-transacoes/blob/main/deteccao_anomalias_transacoes.ipynb)
 
 Projeto prático desenvolvido para a trilha **Santander Dados com Python e IA** da **Digital Innovation One (DIO)**, abordando engenharia de atributos, modelagem supervisionada sob desbalanceamento extremo, ajuste de limiar operacional e explicabilidade auditável com **SHAP (*SHapley Additive exPlanations*)**.
 
